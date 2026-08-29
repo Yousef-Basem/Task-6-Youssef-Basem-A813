@@ -15,6 +15,8 @@ An end-to-end deep learning system that automatically generates natural language
 8. [Usage & Execution](#-usage--execution)
 9. [Interactive Streamlit Application](#-interactive-streamlit-application)
 10. [Model Storage & Hugging Face Sharing](#-model-storage--hugging-face-sharing)
+11. [Demo Video](#-demo-video)
+12. [Submission Checklist](#-submission-checklist)
 
 ---
 
@@ -82,9 +84,9 @@ Task 1.2/
 ├── app/
 │   └── app.py                  # Streamlit web application
 ├── checkpoints/
-│   ├── best_model.pt           # Best model checkpoint weights
-│   ├── vocab.json              # Tokenizer vocabulary mapping
-│   └── resnet50_features.pt    # Cached 2048-d image feature vectors
+│   ├── best_model.pt           # Best model checkpoint weights      [gitignored — too large]
+│   ├── vocab.json              # Tokenizer vocabulary mapping       [tracked — small file]
+│   └── resnet50_features.pt    # Cached 2048-d image feature vectors [gitignored — too large]
 ├── configs/
 │   └── config.yaml             # Centralized YAML configuration
 ├── outputs/
@@ -117,8 +119,11 @@ Task 1.2/
 ├── evaluate_model.py           # CLI script to evaluate checkpoints
 ├── requirements.txt            # Python dependencies
 ├── train.py                    # Main CLI script to run training
+├── .gitignore                  # Excludes large binaries (see below)
 └── README.md                   # Comprehensive documentation
 ```
+
+> **Note:** Large binaries (`best_model.pt`, `resnet50_features.pt`) are excluded from git via `.gitignore` — the trained model is instead hosted on Hugging Face (see [Model Storage & Hugging Face Sharing](#-model-storage--hugging-face-sharing)). The raw dataset (`Images/`, `captions.txt`) is not committed either — it's auto-downloaded via `kagglehub` when you run `train.py`.
 
 ---
 
@@ -220,6 +225,8 @@ streamlit run app/app.py
 
 ## 📦 Model Storage & Hugging Face Sharing
 
+> **Status: ⏳ Pending.** The steps below are the upload procedure; the actual upload has not been done yet, so there is no live link yet. This section will be updated with the real public link once the upload is complete.
+
 The trained weights and vocabulary can be uploaded directly to the Hugging Face Hub:
 
 1. Log in to Hugging Face:
@@ -232,8 +239,32 @@ The trained weights and vocabulary can be uploaded directly to the Hugging Face 
    api = HfApi()
    api.upload_folder(
        folder_path="checkpoints",
-       repo_id="your-username/flickr8k-image-captioner",
+       repo_id="<your-username>/flickr8k-image-captioner",
        repo_type="model"
    )
    ```
-3. **Public Model Hub Link**: `https://huggingface.co/your-username/flickr8k-image-captioner`
+3. **Public Model Hub Link**: `TODO — add the real link here after uploading`
+
+---
+
+## 🎥 Demo Video
+
+> **Status: ⏳ Pending.** A short screen recording showing an image upload and the generated caption in the Streamlit app will be added here (or linked, e.g. via YouTube/Drive) before final submission.
+
+---
+
+## ✅ Submission Checklist
+
+| Item | Status |
+| :--- | :---: |
+| Dataset pipeline, no-leakage split | ✅ Done |
+| Feature extraction (ResNet-50) + caching | ✅ Done |
+| Text preprocessing & vocabulary | ✅ Done |
+| Captioning model (CNN → LSTM) | ✅ Done |
+| Training loop (early stopping, LR scheduling, checkpointing) | ✅ Done |
+| Evaluation (BLEU/ROUGE/METEOR + qualitative samples) | ✅ Done |
+| Modular code structure + unit tests | ✅ Done |
+| Streamlit deployment app | ✅ Done |
+| Dockerization | ⬜ Not started Yet |
+| Demo video in README | ⬜ Pending |
+| Model uploaded to Hugging Face with real public link | ⬜ Pending |
