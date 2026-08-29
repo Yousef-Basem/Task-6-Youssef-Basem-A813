@@ -1,0 +1,98 @@
+[
+  {
+    "image_name": "3089842255_359ccf5c40.jpg",
+    "generated_caption_greedy": "a little girl in a pink dress is playing on a playground",
+    "generated_caption_beam": "a little girl in a pink dress is swinging on a swing",
+    "reference_captions": [
+      "a girl jumping over a red punch bag",
+      "a girl jumps against a punching bag in a field",
+      "a little girl pounces a punching bag on a football field",
+      "barefoot girl in a pink shirt tackles the football equipment on the field",
+      "the long haired child in the pink sweater is jumping up at a punch bag"
+    ]
+  },
+  {
+    "image_name": "3632197966_0c5061025f.jpg",
+    "generated_caption_greedy": "two motorcyclists are riding a dirt bike",
+    "generated_caption_beam": "two motorcyclists are riding a dirt bike",
+    "reference_captions": [
+      "a dirt biker clears a jump",
+      "dirt bikers traverse a series of jumps",
+      "dirt bikes get airborne at a racetrack",
+      "the motorcyclist race on the course",
+      "two people on dirt bikes jumping dirt ramps with several people in the background"
+    ]
+  },
+  {
+    "image_name": "3191982761_88793192ed.jpg",
+    "generated_caption_greedy": "three men in black and white hats are standing on a sidewalk",
+    "generated_caption_beam": "a group of people stand in front of a building",
+    "reference_captions": [
+      "a group of five men are standing in the middle of a room that is crumbling and abandoned",
+      "a group of guys who appear to be a band stand inside the dark graffiticovered and rockstrewn building",
+      "five men are standing in a dark room where there is debris and graffiti on the ground and walls",
+      "five men are standing in a dark room with graffiti on the walls",
+      "four young people are standing in a run down alleyway posing for a picture"
+    ]
+  },
+  {
+    "image_name": "3261493263_381a4c5cc7.jpg",
+    "generated_caption_greedy": "a man and a dog are running in the snow",
+    "generated_caption_beam": "a group of dogs are running through the snow",
+    "reference_captions": [
+      "a dog sled races through the snow",
+      "a dog sled team and their driver",
+      "a musher waves and smiles behind his dogs who are running in snow",
+      "dogs are pulling a person on a sled in the snow",
+      "the musher is pressing the dogs to the finish line"
+    ]
+  },
+  {
+    "image_name": "2861413434_f0e2a10179.jpg",
+    "generated_caption_greedy": "a boy in a blue shirt is playing with a baseball bat",
+    "generated_caption_beam": "a young boy wearing a blue shirt is playing tennis",
+    "reference_captions": [
+      "a boy wearing a blue jacket swings a bat at a white ball",
+      "a little boy in a blue coat hits a ball with a stick",
+      "a little boy in a blue jacket hits a baseball",
+      "a young boy in a blue jacket swings a bat at a ball",
+      "the boy in the blue jacket and grey cap is playing with a ball"
+    ]
+  },
+  {
+    "image_name": "3283626303_8e23d4a842.jpg",
+    "generated_caption_greedy": "a man and a woman are playing in a pool",
+    "generated_caption_beam": "a man and a woman are playing in a pool",
+    "reference_captions": [
+      "children hang on a wall next to water",
+      "four boys in swimming trunks lean on the cement edge of a pool with their legs in the water",
+      "four boys in water are hanging on to the concrete ledge",
+      "four children in the pool",
+      "sveral young boys climbing out of the water on a concrete sidewalk"
+    ]
+  },
+  {
+    "image_name": "2902486045_6298eb22ef.jpg",
+    "generated_caption_greedy": "a dog is running on the grass with a dog",
+    "generated_caption_beam": "a brown dog is playing with a black and white dog",
+    "reference_captions": [
+      "two dogs are peeing at a red fire hydrant",
+      "two dogs are urinating on the red fire hydrant",
+      "two dogs peeing on a fire hydrant",
+      "two dogs pee on the fire hydrant",
+      "two dogs urinating on a red fire hydrant"
+    ]
+  },
+  {
+    "image_name": "3314180199_2121e80368.jpg",
+    "generated_caption_greedy": "a boy in a blue shirt is playing basketball",
+    "generated_caption_beam": "a boy in a blue shirt is playing basketball",
+    "reference_captions": [
+      "a boy chasing a yellow ball",
+      "a child in a red and black striped shirt plays with a yellow ball on a wooden deck",
+      "a little boy in a red striped shirt about to head a soccer ball",
+      "a young boy is punching a yellow ball",
+      "a young boy moving towards a yellow ball"
+    ]
+  }
+]

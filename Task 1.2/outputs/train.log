@@ -1,0 +1,155 @@
+2026-08-28 19:21:13 | INFO    | TrainPipeline | Using device: cuda
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Dataset dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Images dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\Images
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Captions file: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\captions.txt
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Parsing captions and splitting dataset...
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Loaded 8091 unique images with captions.
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Dataset split: Train=6472, Val=809, Test=810 images
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Building vocabulary (min_freq=2)...
+2026-08-28 19:21:15 | INFO    | TrainPipeline | Vocabulary constructed: 4697 unique tokens (saved to checkpoints/vocab.json)
+2026-08-28 19:25:30 | INFO    | TrainPipeline | Using device: cpu
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Dataset dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Images dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\Images
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Captions file: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\captions.txt
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Parsing captions and splitting dataset...
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Loaded 8091 unique images with captions.
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Dataset split: Train=6472, Val=809, Test=810 images
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Building vocabulary (min_freq=2)...
+2026-08-28 19:25:31 | INFO    | TrainPipeline | Vocabulary constructed: 4697 unique tokens (saved to checkpoints/vocab.json)
+2026-08-28 19:37:00 | INFO    | TrainPipeline | Model Architecture:
+ImageCaptioner(
+  (encoder): EncoderCNN(
+    (projection): Sequential(
+      (0): Linear(in_features=2048, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.01, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+      (3): Dropout(p=0.3, inplace=False)
+    )
+  )
+  (decoder): DecoderRNN(
+    (embedding): Embedding(4697, 256)
+    (dropout): Dropout(p=0.3, inplace=False)
+    (rnn): LSTM(256, 512, batch_first=True)
+    (fc): Linear(in_features=512, out_features=4697, bias=True)
+  )
+)
+2026-08-28 19:37:24 | INFO    | TrainPipeline | Using device: cpu
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Dataset dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Images dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\Images
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Captions file: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\captions.txt
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Parsing captions and splitting dataset...
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Loaded 8091 unique images with captions.
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Dataset split: Train=6472, Val=809, Test=810 images
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Building vocabulary (min_freq=2)...
+2026-08-28 19:37:26 | INFO    | TrainPipeline | Vocabulary constructed: 4697 unique tokens (saved to checkpoints/vocab.json)
+2026-08-28 19:37:27 | INFO    | TrainPipeline | Model Architecture:
+ImageCaptioner(
+  (encoder): EncoderCNN(
+    (projection): Sequential(
+      (0): Linear(in_features=2048, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.01, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+      (3): Dropout(p=0.3, inplace=False)
+    )
+  )
+  (decoder): DecoderRNN(
+    (embedding): Embedding(4697, 256)
+    (dropout): Dropout(p=0.3, inplace=False)
+    (rnn): LSTM(256, 512, batch_first=True)
+    (fc): Linear(in_features=512, out_features=4697, bias=True)
+  )
+)
+2026-08-28 19:37:27 | INFO    | TrainPipeline | Starting training for 15 epochs on device: cpu
+2026-08-28 19:37:44 | INFO    | TrainPipeline | Using device: cpu
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Dataset dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Images dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\Images
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Captions file: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\captions.txt
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Parsing captions and splitting dataset...
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Loaded 8091 unique images with captions.
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Dataset split: Train=6472, Val=809, Test=810 images
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Building vocabulary (min_freq=2)...
+2026-08-28 19:37:45 | INFO    | TrainPipeline | Vocabulary constructed: 4697 unique tokens (saved to checkpoints/vocab.json)
+2026-08-28 19:37:46 | INFO    | TrainPipeline | Model Architecture:
+ImageCaptioner(
+  (encoder): EncoderCNN(
+    (projection): Sequential(
+      (0): Linear(in_features=2048, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.01, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+      (3): Dropout(p=0.3, inplace=False)
+    )
+  )
+  (decoder): DecoderRNN(
+    (embedding): Embedding(4697, 256)
+    (dropout): Dropout(p=0.3, inplace=False)
+    (rnn): LSTM(256, 512, batch_first=True)
+    (fc): Linear(in_features=512, out_features=4697, bias=True)
+  )
+)
+2026-08-28 19:37:46 | INFO    | TrainPipeline | Starting training for 15 epochs on device: cpu
+2026-08-28 19:40:41 | INFO    | TrainPipeline | Using device: cpu
+2026-08-28 19:40:42 | INFO    | TrainPipeline | Dataset dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1
+2026-08-28 19:40:42 | INFO    | TrainPipeline | Images dir: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\Images
+2026-08-28 19:40:42 | INFO    | TrainPipeline | Captions file: C:\Users\Youssef\.cache\kagglehub\datasets\adityajn105\flickr8k\versions\1\captions.txt
+2026-08-28 19:40:42 | INFO    | TrainPipeline | Parsing captions and splitting dataset...
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Loaded 8091 unique images with captions.
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Dataset split: Train=6472, Val=809, Test=810 images
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Building vocabulary (min_freq=2)...
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Vocabulary constructed: 4697 unique tokens (saved to checkpoints/vocab.json)
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Model Architecture:
+ImageCaptioner(
+  (encoder): EncoderCNN(
+    (projection): Sequential(
+      (0): Linear(in_features=2048, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.01, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+      (3): Dropout(p=0.3, inplace=False)
+    )
+  )
+  (decoder): DecoderRNN(
+    (embedding): Embedding(4697, 256)
+    (dropout): Dropout(p=0.3, inplace=False)
+    (rnn): LSTM(256, 512, batch_first=True)
+    (fc): Linear(in_features=512, out_features=4697, bias=True)
+  )
+)
+2026-08-28 19:40:43 | INFO    | TrainPipeline | Starting training for 12 epochs on device: cpu
+2026-08-28 19:42:30 | INFO    | TrainPipeline | Epoch 01/12 | Train Loss: 4.4021 | Val Loss: 3.6155 | LR: 0.000500 | Time: 107.1s
+2026-08-28 19:42:30 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 3.6155)
+2026-08-28 19:44:53 | INFO    | TrainPipeline | Epoch 02/12 | Train Loss: 3.4808 | Val Loss: 3.2509 | LR: 0.000500 | Time: 142.4s
+2026-08-28 19:44:53 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 3.2509)
+2026-08-28 19:47:58 | INFO    | TrainPipeline | Epoch 03/12 | Train Loss: 3.1919 | Val Loss: 3.0498 | LR: 0.000500 | Time: 185.5s
+2026-08-28 19:47:58 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 3.0498)
+2026-08-28 19:50:05 | INFO    | TrainPipeline | Epoch 04/12 | Train Loss: 2.9999 | Val Loss: 2.9251 | LR: 0.000500 | Time: 126.5s
+2026-08-28 19:50:05 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.9251)
+2026-08-28 19:52:18 | INFO    | TrainPipeline | Epoch 05/12 | Train Loss: 2.8608 | Val Loss: 2.8400 | LR: 0.000500 | Time: 133.4s
+2026-08-28 19:52:18 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.8400)
+2026-08-28 19:54:25 | INFO    | TrainPipeline | Epoch 06/12 | Train Loss: 2.7461 | Val Loss: 2.7748 | LR: 0.000500 | Time: 126.3s
+2026-08-28 19:54:25 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.7748)
+2026-08-28 19:57:14 | INFO    | TrainPipeline | Epoch 07/12 | Train Loss: 2.6514 | Val Loss: 2.7310 | LR: 0.000500 | Time: 169.2s
+2026-08-28 19:57:14 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.7310)
+2026-08-28 19:59:37 | INFO    | TrainPipeline | Epoch 08/12 | Train Loss: 2.5699 | Val Loss: 2.6950 | LR: 0.000500 | Time: 142.9s
+2026-08-28 19:59:37 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.6950)
+2026-08-28 20:03:34 | INFO    | TrainPipeline | Epoch 09/12 | Train Loss: 2.4991 | Val Loss: 2.6664 | LR: 0.000500 | Time: 237.4s
+2026-08-28 20:03:34 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.6664)
+2026-08-28 20:09:05 | INFO    | TrainPipeline | Epoch 10/12 | Train Loss: 2.4362 | Val Loss: 2.6453 | LR: 0.000500 | Time: 330.5s
+2026-08-28 20:09:05 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.6453)
+2026-08-28 20:13:57 | INFO    | TrainPipeline | Epoch 11/12 | Train Loss: 2.3795 | Val Loss: 2.6296 | LR: 0.000500 | Time: 291.9s
+2026-08-28 20:13:57 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.6296)
+2026-08-28 20:19:10 | INFO    | TrainPipeline | Epoch 12/12 | Train Loss: 2.3310 | Val Loss: 2.6136 | LR: 0.000500 | Time: 313.2s
+2026-08-28 20:19:10 | INFO    | TrainPipeline | ==> Saved new best model checkpoint (Val Loss: 2.6136)
+2026-08-28 20:19:12 | INFO    | TrainPipeline | Running evaluation on unseen test set...
+2026-08-28 20:20:02 | INFO    | TrainPipeline | Evaluating 810 test images (Greedy & Beam Search k=3)...
+2026-08-28 20:22:17 | INFO    | TrainPipeline | =================================================================
+2026-08-28 20:22:17 | INFO    | TrainPipeline |                    EVALUATION RESULTS                   
+2026-08-28 20:22:17 | INFO    | TrainPipeline | =================================================================
+2026-08-28 20:22:17 | INFO    | TrainPipeline | Metric       | Greedy Search      | Beam Search (k=3) 
+2026-08-28 20:22:17 | INFO    | TrainPipeline | -----------------------------------------------------------------
+2026-08-28 20:22:17 | INFO    | TrainPipeline | BLEU-1       | 58.27              | 60.47             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | BLEU-2       | 40.41              | 42.39             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | BLEU-3       | 27.16              | 29.20             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | BLEU-4       | 18.33              | 19.91             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | ROUGE-L      | 44.40              | 45.18             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | METEOR       | 38.43              | 39.39             
+2026-08-28 20:22:17 | INFO    | TrainPipeline | =================================================================
+2026-08-28 20:22:19 | INFO    | TrainPipeline | Training and evaluation completed successfully!
