@@ -84,9 +84,7 @@ Task 1.2/
 ├── app/
 │   └── app.py                  # Streamlit web application
 ├── checkpoints/
-│   ├── best_model.pt           # Best model checkpoint weights      [gitignored — too large]
-│   ├── vocab.json              # Tokenizer vocabulary mapping       [tracked — small file]
-│   └── resnet50_features.pt    # Cached 2048-d image feature vectors [gitignored — too large]
+│   └── vocab.json              # Tokenizer vocabulary mapping [tracked — small file]
 ├── configs/
 │   └── config.yaml             # Centralized YAML configuration
 ├── outputs/
@@ -119,7 +117,6 @@ Task 1.2/
 ├── evaluate_model.py           # CLI script to evaluate checkpoints
 ├── requirements.txt            # Python dependencies
 ├── train.py                    # Main CLI script to run training
-├── .gitignore                  # Excludes large binaries (see below)
 └── README.md                   # Comprehensive documentation
 ```
 
